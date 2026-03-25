@@ -1,0 +1,23 @@
+{
+  "name": "adversarial-harness",
+  "version": "0.1.0",
+  "description": "GAN-inspired adversarial quality loop for AI coding agents. Hard fitness gates, LLM adversary profiles, and self-calibrating evaluators.",
+  "author": {
+    "name": "2233admin",
+    "url": "https://github.com/2233admin"
+  },
+  "repository": "https://github.com/2233admin/adversarial-harness",
+  "homepage": "https://github.com/2233admin/adversarial-harness",
+  "license": "MIT",
+  "keywords": [
+    "adversarial",
+    "harness",
+    "quality-loop",
+    "code-review",
+    "claude-code",
+    "gan-inspired",
+    "evaluator",
+    "fitness"
+  ],
+  "skills": "./skills/"
+}
